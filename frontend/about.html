@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Nats Pitch Dashboard</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0a0f24, #14213D);
+            color: white;
+        }
+
+        
+        .navbar {
+            background: rgba(255,255,255,0.12);
+            backdrop-filter: blur(10px);
+            padding: 16px 30px;
+            display: flex;
+            gap: 25px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            transition: 0.25s ease;
+        }
+
+        .navbar a:hover {
+            color: #ff4d4d;
+        }
+
+        
+        .container {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0px 0px 40px rgba(0,0,0,0.3);
+            animation: fadeIn 0.6s ease forwards;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 42px;
+            color: #ff4d4d;
+            margin-bottom: 20px;
+            text-shadow: 0px 3px 10px rgba(0,0,0,0.4);
+        }
+
+        h2 {
+            color: #ff4d4d;
+            margin-top: 30px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        ul {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(10px);}
+            to   {opacity: 1; transform: translateY(0px);}
+        }
+
+        .team-logo {
+            display: block;
+            width: 120px;
+            margin: 30px auto 10px;
+            filter: drop-shadow(0 0 15px rgba(255,255,255,0.4));
+        }
+    </style>
+
+</head>
+
+<body>
+
+    
+    <nav class="navbar">
+        <a href="index.html">Dashboard</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    
+    <img src="nats_logo.jpg" class="team-logo" alt="Nationals Logo">
+
+    <div class="container">
+        <h1>About This Project</h1>
+
+        <p>
+            The <strong>Washington Nationals Pitch Dashboard</strong> is an interactive web application 
+            designed to visualize and summarize MLB pitcher performance using real game-level pitch tracking data.
+        </p>
+
+        <h2>Project Overview</h2>
+        <p>
+            This tool connects a modern frontend interface with a Python FastAPI backend and SQLite database. 
+            Users can select a pitcher and instantly view a detailed breakdown of their pitch usage, velocity, 
+            movement, spin rate, and batted ball outcomes. The goal is to present baseball analytics in a clear, 
+            visually appealing format.
+        </p>
+
+        <h2>Technical Features</h2>
+        <ul>
+            <li><strong>Frontend:</strong> HTML, CSS, JavaScript (Fetch API)</li>
+            <li><strong>Backend:</strong> Python FastAPI (REST API)</li>
+            <li><strong>Database:</strong> SQLite (pitches.db)</li>
+            <li><strong>Styling:</strong> Nationals-themed design, glass-UI components, animations</li>
+            <li><strong>Data:</strong> MLB pitch-level metrics (speed, spin, movement, exit velocity, etc.)</li>
+        </ul>
+
+        <h2>How It Works</h2>
+        <ul>
+            <li>The frontend loads a dropdown list of MLB pitchers.</li>
+            <li>When a pitcher is selected, JavaScript makes a GET request to the backend API.</li>
+            <li>The backend queries the SQLite database using Python and returns aggregated statistics.</li>
+            <li>The UI displays a formatted, animated table summarizing the pitch data.</li>
+        </ul>
+
+        <h2>Purpose</h2>
+        <p>
+            This application demonstrates full-stack software engineering skills: database management, 
+            backend service creation, frontend UI design, API interaction, and handling real datasets.
+        </p>
+
+        <h2>Developer</h2>
+        <p><strong>Binyam Wodajo</strong></p>
+
+    </div>
+
+</body>
+</html>

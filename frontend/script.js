@@ -33,7 +33,7 @@ function renderSummaryTable(summary) {
     }
 
     let html = `
-        <table border="1" cellpadding="8" style="margin-top: 20px; border-collapse: collapse; width: 100%;">
+        <table class="fade-in" border="1" cellpadding="8" style="margin-top: 20px; border-collapse: collapse; width: 100%;">
             <thead>
                 <tr>
                     <th>Pitch Type</th>
